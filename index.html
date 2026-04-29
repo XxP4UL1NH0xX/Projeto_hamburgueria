@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brasa Burger House</title>
+  <meta name="description" content="Hamburgueria artesanal com smash burgers, combos, milk-shakes e pedidos online.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Brasa Burger House">
+      <span class="brand-mark">BB</span>
+      <span>
+        <strong>Brasa Burger</strong>
+        <small>House</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#combos">Combos</a>
+      <a href="#pedido">Pedido</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <a class="floating-cart" href="#pedido" aria-label="Ver carrinho">
+    <span class="cart-icon" aria-hidden="true">🛒</span>
+    <strong id="floatingCartCount">0</strong>
+  </a>
+
+  <main>
+    <section class="hero" id="inicio" aria-label="Brasa Burger House">
+      <img class="hero-media" src="assets/hero-burger.png" alt="Hambúrguer artesanal da Brasa Burger com batatas rústicas">
+      <div class="hero-overlay"></div>
+      <div class="hero-fire" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Aberto hoje até 23h</p>
+        <h1>Brasa Burger</h1>
+        <p class="hero-copy">Smash burgers suculentos, pão selado na manteiga, cheddar cremoso e molhos feitos na casa.</p>
+        <div class="hero-badges" aria-label="Destaques">
+          <span>Smash na hora</span>
+          <span>Molho secreto</span>
+          <span>Entrega quente</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button primary" href="#cardapio">Ver cardápio</a>
+          <a class="button secondary" href="#pedido">Montar pedido</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-strip" aria-label="Promoções">
+      <div class="promo-track">
+        <span>Combo do dia com fritas crocantes</span>
+        <span>Smash prensado na chapa quente</span>
+        <span>Milk-shake cremoso até 23h</span>
+        <span>Peça online e retire no balcão</span>
+        <span>Combo do dia com fritas crocantes</span>
+        <span>Smash prensado na chapa quente</span>
+      </div>
+    </section>
+
+    <section class="quick-info reveal" aria-label="Informações rápidas">
+      <div>
+        <strong>35 min</strong>
+        <span>entrega média</span>
+      </div>
+      <div>
+        <strong>4.9/5</strong>
+        <span>avaliação local</span>
+      </div>
+      <div>
+        <strong>R$ 8</strong>
+        <span>taxa no bairro</span>
+      </div>
+      <div>
+        <strong>11h-23h</strong>
+        <span>terça a domingo</span>
+      </div>
+    </section>
+
+    <section class="section intro reveal">
+      <div>
+        <p class="eyebrow">Feito na chapa</p>
+        <h2>Hambúrguer com fogo, textura e molho de verdade.</h2>
+      </div>
+      <p>Selecionamos carnes frescas, prensamos cada burger na hora e finalizamos tudo com acompanhamentos crocantes. O pedido sai rápido sem perder aquele capricho de hamburgueria de bairro.</p>
+    </section>
+
+    <section class="section menu-section reveal" id="cardapio">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Cardápio</p>
+          <h2>Escolha seu favorito</h2>
+        </div>
+        <div class="filters" role="tablist" aria-label="Categorias do cardápio">
+          <button class="filter active" type="button" data-filter="todos">Todos</button>
+          <button class="filter" type="button" data-filter="burger">Burgers</button>
+          <button class="filter" type="button" data-filter="side">Acompanhamentos</button>
+          <button class="filter" type="button" data-filter="drink">Bebidas</button>
+        </div>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="section combos reveal" id="combos">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Mais pedidos</p>
+          <h2>Combos da casa</h2>
+        </div>
+      </div>
+      <div class="combo-grid">
+        <article class="combo-card">
+          <img src="assets/combo-classic.png" alt="Combo clássico com burger, batata e refrigerante">
+          <div>
+            <span>Combo clássico</span>
+            <h3>Brasa + fritas + refri</h3>
+            <p>O trio certeiro para matar a fome sem inventar moda.</p>
+            <button class="button compact add-combo" type="button" data-combo="0">Adicionar</button>
+          </div>
+        </article>
+        <article class="combo-card featured">
+          <img src="assets/combo-double.png" alt="Combo duplo com burger alto, onion rings e milk-shake">
+          <div>
+            <span>Para dividir</span>
+            <h3>Double + rings + shake</h3>
+            <p>Carne dobrada, anéis crocantes e milk-shake de baunilha.</p>
+            <button class="button compact add-combo" type="button" data-combo="1">Adicionar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section order-section reveal" id="pedido">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Pedido online</p>
+          <h2>Seu carrinho</h2>
+        </div>
+      </div>
+      <div class="order-layout">
+        <aside class="order-panel" aria-label="Resumo do pedido">
+          <div id="cartItems" class="cart-items">
+            <p class="empty-cart">Seu carrinho está esperando o primeiro burger.</p>
+          </div>
+          <div class="cart-totals">
+            <div>
+              <span>Subtotal</span>
+              <strong id="subtotal">R$ 0,00</strong>
+            </div>
+            <div>
+              <span>Entrega</span>
+              <strong id="delivery">R$ 0,00</strong>
+            </div>
+            <div class="grand-total">
+              <span>Total</span>
+              <strong id="total">R$ 0,00</strong>
+            </div>
+          </div>
+        </aside>
+        <form class="checkout" id="checkoutForm">
+          <label>
+            Nome
+            <input type="text" name="name" placeholder="Seu nome" required>
+          </label>
+          <label>
+            Telefone
+            <input type="tel" name="phone" placeholder="(11) 99999-9999" required>
+          </label>
+          <label>
+            Entrega ou retirada
+            <select name="deliveryType">
+              <option value="Entrega">Entrega</option>
+              <option value="Retirada">Retirada no balcão</option>
+            </select>
+          </label>
+          <label>
+            Endereço ou observações
+            <textarea name="notes" rows="4" placeholder="Rua, número, complemento, ponto de referência"></textarea>
+          </label>
+          <button class="button primary full" type="submit">Finalizar pedido</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section reviews reveal">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Avaliações</p>
+          <h2>Quem prova, volta</h2>
+        </div>
+      </div>
+      <div class="review-grid">
+        <blockquote>
+          <p>"Carne no ponto, pão macio e batata bem sequinha. Virou meu pedido de sexta."</p>
+          <cite>Marina Lopes</cite>
+        </blockquote>
+        <blockquote>
+          <p>"O molho da casa é absurdo. O double smash chega quente e bem embalado."</p>
+          <cite>Rafael Nunes</cite>
+        </blockquote>
+        <blockquote>
+          <p>"Atendimento rápido e combo honesto. Recomendo o onion rings."</p>
+          <cite>Bianca Prado</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section contact reveal" id="contato">
+      <div>
+        <p class="eyebrow">Visite a casa</p>
+        <h2>Rua das Brasas, 248</h2>
+        <p>Centro, São Paulo - SP</p>
+      </div>
+      <div class="contact-actions">
+        <a class="button primary" href="tel:+5511999999999">Ligar agora</a>
+        <a class="button secondary" href="https://wa.me/5511999999999" target="_blank" rel="noreferrer">WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Brasa Burger House</span>
+    <span>Hambúrguer artesanal desde 2018</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
